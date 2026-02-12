@@ -2,7 +2,7 @@ import json
 from firecrawl import Firecrawl
 
 # 1. Initialize Firecrawl
-app = Firecrawl(api_key="fc-8c3a6722f12d43319a1e6d5afcd23c2b")
+app = Firecrawl
 
 # 2. Define your targets
 competitors = [
